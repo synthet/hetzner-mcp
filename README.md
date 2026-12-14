@@ -51,7 +51,7 @@ Stdio transport only (for Cursor, Claude Desktop, etc.).
   "mcpServers": {
     "hetzner": {
       "command": "node",
-      "args": ["D:/Projects/hetzner-mcp/dist/index.js"],
+      "args": ["/path/to/hetzner-mcp/dist/index.js"],
       "env": {
         "HCLOUD_TOKEN": "your-token-here",
         "HCLOUD_MCP_ALLOW_DESTRUCTIVE": "false"
