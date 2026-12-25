@@ -1,4 +1,6 @@
-# hetzner-mcp
+<img src="assets/icon-256.png" width="96" height="96" alt="Hetzner MCP icon">
+
+# Hetzner MCP
 
 MCP server for [Hetzner Cloud](https://www.hetzner.com/cloud) that wraps the official [`hcloud`](https://github.com/hetznercloud/cli) CLI. It exposes structured tools, resources, and prompts for AI agents to inspect and optionally manage infrastructure safely.
 
